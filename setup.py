@@ -13,7 +13,7 @@ from setuptools import find_packages, setup, Command
 # Package meta-data.
 NAME = 'onnxdiffer'
 DESCRIPTION = 'Comparison of onnx models by structure, parameters and onnxruntime'
-URL = 'https://github.com/Taot-chen/onnx-diff'
+URL = 'https://github.com/Oehuosi/onnx-diff'
 EMAIL = 'oehuosi@oehuosi.com'
 AUTHOR = 'oehuosi'
 REQUIRES_PYTHON = '>=3.8'

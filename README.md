@@ -237,7 +237,7 @@ python3 -m pip install onnxdiffer
 ### 3.2 Install from source code
 
 ```bash
-git clone https://github.com/Taot-chen/onnx-diff.git
+git clone https://github.com/Oehuosi/onnx-diff.git
 cd onnx-diff
 python3 setup.py sdist bdist_wheel
 python3 -m pip install ./dist/*.whl
